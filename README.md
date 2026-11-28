@@ -175,7 +175,7 @@ To update, edit this README on GitHub (pencil icon) and change the emoji in the 
 | T13 | Compute hallucination rates by model | Angelica | Nov 23 | ⬜ Not started | T04 |  |
 | T14 | Compute cost per answer and per trustworthy answer | Alex | Nov 23 | ⬜ Not started | T05, T06 |  |
 | T15 | Find the most important features | Javier | Nov 27 | ✅ Done | T12 | Compared built-in importance, test-set permutation importance (single and grouped one-hots), and SHAP for the tuned RF and XGBoost. The LLM that wrote the answer is the strongest factor (ROC-AUC drop 0.14), then word_overlap (0.05–0.09; higher overlap → less hallucination); length_ratio adds almost nothing. Outputs: results/T15_feature_importance.csv and results/T15_grouped_permutation_importance.csv. |
-| T16 | Cluster the hallucinated answers | Angelica | Nov 27 | ⬜ Not started | T07 |  |
+| T16 | Cluster the hallucinated answers | Angelica | Nov 27 | 🟨 In progress | T07 | Applied K-means clustering to 7,641 hallucinated responses using five engineered features. Compared 2–6 clusters and selected two based on the highest silhouette score (0.297). Found differences in answer length, word overlap, and missing numbers and names. Results are exploratory due to weak cluster separation. Submitted in PR #8 for team review. |
 | T17 | Find the best threshold; simulate local-first fallback | Alex | Nov 30 | ⬜ Not started | T12, T14 |  |
 | T18 | Build the learning curve | Alex | Nov 30 | ⬜ Not started | T12 |  |
 | T19 | Run the sensitivity analysis | Alex | Nov 30 | ⬜ Not started | T17 |  |
